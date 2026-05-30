@@ -46,12 +46,12 @@ export default function RootLayout({
               <div className="flex items-center gap-2">
                 <Show when="signed-out">
                   <div className="flex gap-2">
-                    <SignInButton>
+                    <SignInButton mode="modal">
                       <Button variant="outline" size="sm">
                         Sign in
                       </Button>
                     </SignInButton>
-                    <SignUpButton>
+                    <SignUpButton mode="modal">
                       <Button variant="default" size="sm">
                         Sign up
                       </Button>
